@@ -1,13 +1,13 @@
 {% set name = "classify-imports" %}
-{% set version = "4.1.0" %}
+{% set version = "4.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/classify_imports-{{ version }}.tar.gz
-  sha256: 69ddc4320690c26aa8baa66bf7e0fa0eecfda49d99cf71a59dee0b57dac82616
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/classify_imports-{{ version }}.tar.gz
+  sha256: 83af69ba9d4d05dd15146848d7b2cfa900a8f5cc81f26693688af73e8b199497
 
 build:
   noarch: python
